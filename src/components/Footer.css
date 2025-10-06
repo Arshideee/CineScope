@@ -1,0 +1,91 @@
+/* Footer.css */
+.footer {
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  color: #f1f1f1;
+  font-family: 'Poppins', sans-serif;
+}
+
+.footer-logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 1rem;
+  letter-spacing: 1px;
+  transition: transform 0.3s;
+}
+
+.footer-logo:hover {
+  transform: scale(1.05);
+  color: #ffd700;
+}
+
+.footer-desc {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #e0e0e0;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 0.6rem;
+}
+
+.footer-links a {
+  color: #e0e0e0;
+  text-decoration: none;
+  transition: color 0.2s, transform 0.2s;
+}
+
+.footer-links a:hover {
+  color: #ffd700;
+  transform: translateX(5px);
+}
+
+.footer-social {
+  display: flex;
+  gap: 1rem;
+}
+
+.social-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  transition: all 0.3s;
+  font-size: 1.1rem;
+}
+
+.social-icon:hover {
+  background: #ffd700;
+  color: #1e3c72;
+  transform: scale(1.2);
+}
+
+.footer-bottom {
+  background: rgba(0,0,0,0.2);
+  font-size: 0.85rem;
+  color: #f1f1f1;
+}
+
+@media (max-width: 768px) {
+  .footer-logo {
+    font-size: 1.5rem;
+  }
+
+  .footer-links li {
+    margin-bottom: 0.4rem;
+  }
+
+  .social-icon {
+    width: 35px;
+    height: 35px;
+  }
+}
